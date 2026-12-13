@@ -1,0 +1,9 @@
+# Only this repository's own workflows. The action's npm dependencies are updated in credroster/credroster-cli
+# (integrations/credroster-action), where it is developed, and copied here on release.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      actions: { update-types: [minor, patch] }
